@@ -1,0 +1,77 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(255, 245, 250);
+
+}
+header{
+    background-color: #927580;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+}
+.banner{
+    background-image: url('imagens/banner-legal.webp');
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: black;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.banner-content{
+    width: 80%;
+
+}
+.banner h1{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+
+}
+.banner p{
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+nav a{
+    color: #333;
+    text-decoration: none;
+    margin: 0.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    background-color: white;
+}
+
+nav a:hover{
+    background-color: wheat;
+}
+
+main{
+    width: 80%;
+    margin: 2rem auto;
+}
+.categoria{
+    margin-bottom: 2rem;
+
+}
+
+.produto{
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.produto img{ /* isso aqui é praticamente inutil porque as minhas imagens já são pequenas */
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
